@@ -1,6 +1,7 @@
 {
   "name": "小小绘本馆",
   "short_name": "小小绘本馆",
+  "description": "幼儿互动点读绘本",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
